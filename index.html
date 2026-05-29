@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Empowering affirmations to lift you up, every single day">
+    <title>KTP's Piece - Empowering Affirmations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>✨ KTP's Piece</h1>
+            <p class="tagline">Empowering affirmations for your journey</p>
+        </header>
+
+        <main>
+            <div class="affirmation-container">
+                <div class="affirmation-card">
+                    <p id="affirmation-text" class="affirmation-text">
+                        Click below to receive your daily affirmation...
+                    </p>
+                </div>
+
+                <div class="button-group">
+                    <button id="generate-btn" class="btn btn-primary">
+                        ✨ Get Affirmation
+                    </button>
+                    <button id="save-btn" class="btn btn-secondary">
+                        ❤️ Save
+                    </button>
+                </div>
+            </div>
+
+            <section class="saved-affirmations">
+                <h2>💾 Saved Affirmations</h2>
+                <div id="saved-list" class="saved-list">
+                    <p class="empty-state">No saved affirmations yet. Start saving your favorites!</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Remember: You are worthy. You are strong. You are loved. 💜</p>
+            <p class="footer-credit">Built with 🙏 and ❤️</p>
+        </footer>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
